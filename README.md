@@ -1,6 +1,7 @@
 # 💫 About Me:
 I'm a Developer & 3D Artist looking to develop projects that integrate software engineering with graphic design, UI/UX design, game design, and other interactive applications
 
+Check out my portfolio here: https://logiccubed.com
 
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/logiccubed) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/johann-ocuaman) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/LogicCubed) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCpTYxLSZ8ka-IAS2utMcrtQ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:johannocuaman@gmail.com) 
